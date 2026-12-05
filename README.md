@@ -1,10 +1,10 @@
 ## Hello, I'm Georgi👋
 
-This is where I store my official and unofficial ideas and projects as a cybersecurity professional. 
+This is where I document  my official and unofficial ideas and projects as a cybersecurity professional. 
 
 
 ## Projects
-<a href="[https://google.com](https://github.com/0xwarwock/wazuh-soc-homelab)">wazuh-soc-homelab</a>    - A functional SIEM I created using multiple VMs such as: Windonws Endpoint, Ubuntu Server, my host, and a Kali Linux for rule testing purposes.
+[wazuh-soc-homelab](https://github.com/0xwarwock/wazuh-soc-homelab) - A functional Security Operations Center (SOC) infrastructure responsible for collecting logs from multiple Endpoints and correlate security events. 
 
 ## Certifications
 
