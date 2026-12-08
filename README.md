@@ -4,8 +4,10 @@ This is where I document  my official and unofficial ideas and projects as a cyb
 
 
 ## Projects
-[wazuh-soc-homelab](https://github.com/0xwarwock/wazuh-soc-homelab) - A functional Security Operations Center (SOC) infrastructure responsible for collecting logs from multiple Endpoints and correlate security events. 
+1. [wazuh-soc-homelab](https://github.com/0xwarwock/wazuh-soc-homelab) - A functional Security Operations Center (SOC) infrastructure responsible for collecting logs from multiple Endpoints and correlate security events. 
+2. [Offensive-Lab](https://github.com/0xwarwock/Offensive-Lab) -  A local Active Directory lab with one Windows Server DC (domain controller) and two domain-joined Windows Endpoints for hands-on penetration testing.
 
+   
 ## Certifications
 
 <img src="https://img.shields.io/badge/CCNA%3A%20Introduction%20to%20Networks-0078B8?style=for-the-badge&amp;logo=cisco&amp;logoColor=white" alt="CCNA: Introduction to Networks" />
